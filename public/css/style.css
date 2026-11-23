@@ -1,0 +1,42 @@
+body {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 0 16px;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    color: #222;
+    background: #f5f5f5;
+}
+
+header,
+nav {
+    display: flex;
+    gap: 16px;
+}
+
+header {
+    align-items: center;
+    margin-bottom: 32px;
+}
+
+a {
+    color: #075985;
+}
+
+.game-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+}
+
+.Gamecard,
+.detail-card {
+    padding: 16px;
+    border: 1px solid #ddd;
+    background: white;
+}
+
+input,
+button {
+    padding: 8px;
+}
