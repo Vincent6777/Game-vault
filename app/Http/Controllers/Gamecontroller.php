@@ -37,7 +37,7 @@ class Gamecontroller extends Controller
             "Name" => "Microsoft flight simulator",
             "Price" => 69.99,
             "Genre" => "Open world",
-            "Description" => "A game where you can fly planes, see the world from different days and fly into 2 similar looking buildings."
+            "Description" => "A game where you can fly planes, see the world from different days from the sky."
         ],
         5. => [
             "id" => 5,
